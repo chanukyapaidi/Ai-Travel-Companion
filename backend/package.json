@@ -1,0 +1,40 @@
+{
+  "name": "ai-travel-companion-backend",
+  "version": "1.0.0",
+  "description": "Backend for AI Travel Companion - AI-powered travel planning platform",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/data/indiaSeed.js",
+    "build": "npm install",
+    "test": "jest --detectOpenHandles"
+  },
+  "keywords": [
+    "travel",
+    "ai",
+    "planning",
+    "trip",
+    "chatbot"
+  ],
+  "author": "Your Company",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.0.0",
+    "helmet": "^7.0.0",
+    "express-validator": "^7.0.0",
+    "axios": "^1.5.0",
+    "openai": "^4.11.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  }
+}
